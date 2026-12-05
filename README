@@ -1,0 +1,39 @@
+# Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation"
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation". This deposit contains 50 participant(s); 50 EEG recording(s); task(s): manuscriptsleepdoes. Source record: https://zenodo.org/records/7347842.
+Dataset containing the raw as well as the subject-level data for the two experiments reported in the manuscript "Sleep does not influence schema-facilitated motor memory consolidation".
+
+This BIDS dataset contains 50 recordings (50 EDF) from 50 subject labels, 76.1 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Reverberi, Serena, Dolfen, Nina, van Roy, Anke, Albouy, Genevieve, King, Bradley R.. "Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation"". https://zenodo.org/records/7347842. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation", https://doi.org/10.5281/zenodo.7347842 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1101/2022.05.11.491461
+Participant count: the upstream record text states no participant count; the 50 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names carry no task name; the task label `manuscriptsleepdoes` was taken from the upstream record text (the upstream record title in condensed form; no file or folder name carries a task name).
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+
+## At a glance
+
+- 50 participant(s); 50 EEG recording(s); task(s): manuscriptsleepdoes; device (sidecar): n/a; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
