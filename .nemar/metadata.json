@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
+  "description": "Raw EEG recordings from 50 participants across two experiments investigating whether sleep influences schema-facilitated motor memory consolidation. The dataset is a signal-identical BIDS conversion of the original Zenodo release, with EDF recordings at a 500 Hz sampling rate. It accompanies the published manuscript on sleep and motor memory consolidation.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Reverberi, Serena": {
       "orcid": "0000-0001-9345-6995"
@@ -16,6 +20,27 @@
       "orcid": "0000-0002-3010-8755"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "motor memory consolidation"
+    },
+    {
+      "term": "schema"
+    },
+    {
+      "term": "Memory Consolidation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069077"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.7347842",
@@ -43,47 +68,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "3.32 GB (51 files)"
+    "3.32 GB (52 files)"
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "Raw EEG recordings from 50 participants across two experiments investigating whether sleep influences schema-facilitated motor memory consolidation. The data are a signal-identical BIDS conversion of the original Zenodo release, with EDF recordings sampled at 500 Hz and about 76 hours of data in total. The dataset supports the associated study of sleep, schemas, and motor sequence memory.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "sleep"
-    },
-    {
-      "term": "motor memory consolidation"
-    },
-    {
-      "term": "schema"
-    },
-    {
-      "term": "Memory Consolidation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069077"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    }
-  ],
-  "source_hash": "63f3612d1832b502cee567ac54b4c0781df0fad32d13cf4c6412673082ce392b"
+  "methods_description": "EEG recordings were stored as EDF files with a sampling frequency of 500 Hz. They were converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised.",
+  "source_hash": "72e860b48e0ab47979f0dfcceaf28d158ee795babf605bea9a00492630ace0a4"
 }
