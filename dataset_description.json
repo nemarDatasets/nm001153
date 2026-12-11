@@ -13,7 +13,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.7347842",
-      "URL": "https://zenodo.org/records/7347842"
+      "URL": "https://zenodo.org/records/7347842",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -22,5 +23,8 @@
     "https://doi.org/10.1371/journal.pone.0280591"
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "In your statement, please include the full name of the IRB or ethics committee who approved or waived your study, as well as whether or not you obtained informed written or verbal consent."
+  ]
 }
