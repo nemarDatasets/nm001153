@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "description": "This dataset accompanies the manuscript investigating whether sleep influences schema-facilitated motor memory consolidation. It contains behavioral and neuroimaging data organized in BIDS format, collected to test how prior knowledge (schema) and post-learning sleep affect the consolidation of newly learned motor sequences.",
+  "description": "Raw EEG recordings from 50 participants across two experiments investigating whether sleep influences schema-facilitated motor memory consolidation. The dataset is a signal-identical BIDS conversion of a Zenodo release accompanying the associated manuscript. It contains EDF recordings with a 500 Hz sampling rate.",
   "methods_description": "EEG recordings were stored as EDF files with a sampling frequency of 500 Hz. They were converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -23,10 +23,7 @@
   },
   "keywords": [
     {
-      "term": "motor memory consolidation"
-    },
-    {
-      "term": "schema"
+      "term": "EEG"
     },
     {
       "term": "Sleep",
@@ -34,10 +31,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "motor learning"
+      "term": "motor memory consolidation"
     },
     {
-      "term": "memory consolidation"
+      "term": "schema"
+    },
+    {
+      "term": "Memory Consolidation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069077"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "81c5566f88b9ff15051bbb8e30269e886e023620f333366d71e669def401015b"
+  "source_hash": "c28842c313dd3595e9f61fb267f1a2ebdb6030bbc8e095e8b9cdcb0e105af124"
 }
