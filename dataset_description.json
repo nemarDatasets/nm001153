@@ -1,30 +1,30 @@
 {
-  "Name": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
-  "License": "CC-BY-4.0",
-  "Authors": [
-    "Reverberi, Serena",
-    "Dolfen, Nina",
-    "van Roy, Anke",
-    "Albouy, Genevieve",
-    "King, Bradley R."
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.5281/zenodo.7347842",
-      "URL": "https://zenodo.org/records/7347842",
-      "Version": "1"
-    }
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.1101/2022.05.11.491461",
-    "https://zenodo.org/records/7347842",
-    "https://doi.org/10.1371/journal.pone.0280591"
-  ],
-  "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
-  "EthicsApprovals": [
-    "In your statement, please include the full name of the IRB or ethics committee who approved or waived your study, as well as whether or not you obtained informed written or verbal consent."
-  ]
+    "Name": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "raw",
+    "License": "CC-BY-4.0",
+    "Authors": [
+        "Reverberi, Serena",
+        "Dolfen, Nina",
+        "van Roy, Anke",
+        "Albouy, Genevieve",
+        "King, Bradley R."
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.5281/zenodo.7347842",
+            "URL": "https://zenodo.org/records/7347842",
+            "Version": "1"
+        }
+    ],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.1101/2022.05.11.491461",
+        "https://zenodo.org/records/7347842",
+        "https://doi.org/10.1371/journal.pone.0280591"
+    ],
+    "Version": "1.0.3",
+    "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+    "EthicsApprovals": [
+        "In your statement, please include the full name of the IRB or ethics committee who approved or waived your study, as well as whether or not you obtained informed written or verbal consent."
+    ]
 }
