@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "description": "Raw EEG recordings from two experiments investigating whether sleep influences schema-facilitated motor memory consolidation. The dataset contains 50 EDF recordings from 50 participants, converted to BIDS from the original Zenodo release. It accompanies the published manuscript on sleep and motor memory consolidation.",
-  "methods_description": "EEG recordings were stored as EDF files with a sampling frequency of 500 Hz. They were converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised.",
+  "description": "Raw EEG recordings from 50 participants across two experiments investigating whether sleep influences schema-facilitated motor memory consolidation. The dataset is a signal-identical BIDS conversion of the Zenodo release accompanying the associated manuscript, with EDF recordings sampled at 500 Hz.",
+  "methods_description": "EEG recordings were stored as EDF files and converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised. The sidecar sampling frequency is 500 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,7 +49,7 @@
     {
       "identifier": "10.1101/2022.05.11.491461",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1371/journal.pone.0280591",
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "470090bad1645299a9503df2da1686dff23f5f1aa4047d5cf2db640a98e9587c"
+  "source_hash": "04b8ff96dbcb2271137d887aec0ff28aa9236fa486a312d2c6d720a6e2a8dd19"
 }
