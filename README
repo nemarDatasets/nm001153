@@ -37,3 +37,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## At a glance
 
 - 50 participant(s); 50 EEG recording(s); task(s): manuscriptsleepdoes; device (sidecar): n/a; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## File Organization
+
+This dataset follows the BIDS directory layout with subject directories () containing recording data, sidecar JSON files, and top-level metadata (, , , ).
