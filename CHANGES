@@ -1,3 +1,8 @@
+1.0.5	2026-12-25
+	- EDF annotations: recorder marker 'New Segment' written in lower case in sub-N05, sub-N08, sub-N11, sub-W03 and sub-W09; signal samples unchanged.
+	- README: quoted the consent statement of the publication and described the conversion.
+	- Regenerated the quality report.
+
 1.0.4	2026-12-25
   - Removed an incorrect EthicsApprovals entry (it was journal instruction text, not an approval).
   - Declared the dataset a derivative (500 Hz release of a 1000 Hz acquisition) and rewrote README.

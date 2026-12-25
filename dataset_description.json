@@ -22,7 +22,7 @@
         "https://zenodo.org/records/7347842",
         "https://doi.org/10.1371/journal.pone.0280591"
     ],
-    "Version": "1.0.4",
+    "Version": "1.0.5",
     "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
     "GeneratedBy": [
         {
@@ -31,7 +31,7 @@
         },
         {
             "Name": "NEMAR BIDS conversion",
-            "Description": "EDF samples copied unmodified; header identifiers anonymised; upstream marker files converted to events.tsv."
+            "Description": "EDF signal samples copied unmodified; header identifiers anonymised; recorder marker 'New Segment' written in lower case in five recordings; upstream marker files converted to events.tsv."
         }
     ]
 }
