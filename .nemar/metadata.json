@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "description": "Polysomnography recordings (EEG, EOG, EMG) from Experiment 1 of a study on schema-facilitated motor memory consolidation, covering 50 healthy young adults. Each recording spans the delay between two sessions of a motor sequence task, during which participants either took a 90-minute nap or stayed awake watching a film. Files are a BIDS derivative of the original Zenodo release, resampled at 500 Hz, with event markers converted to events.tsv.",
-  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp using 13 channels (Fz, Cz, Pz, Oz, C3, C4, four EOG, two EMG and REF2). Recordings covered the interval between two motor sequence task sessions, with a 90-minute nap opportunity or quiet wakefulness. Markers for closing and opening doors and lights were converted to events files.",
+  "description": "Polysomnography recordings (EEG, EOG, EMG) from 50 healthy young adults who either took a 90-minute nap or stayed awake between two sessions of a motor sequence task. The data come from Experiment 1 of a study testing whether sleep influences schema-facilitated motor memory consolidation. This is a BIDS derivative of the original Zenodo release, with 500 Hz EDF files and event markers for closing and opening the doors and lights.",
+  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp using 13 channels: Fz, Cz, Pz, Oz, C3, C4, four EOG, two EMG and REF2. Each recording covers the delay between two motor sequence task sessions. Participants either had a 90-minute nap opportunity or stayed awake watching a film. The released files are at 500 Hz, whereas the paper reports digitisation at 1000 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,10 +23,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "polysomnography"
     },
     {
-      "term": "polysomnography"
+      "term": "EEG"
     },
     {
       "term": "Sleep",
@@ -41,6 +41,9 @@
     },
     {
       "term": "nap"
+    },
+    {
+      "term": "motor sequence learning"
     }
   ],
   "related_identifiers": [
@@ -86,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b2a8e044fc613b8c0bff1a1d971ff850fb7262869d38d2577c4b9354b088720f"
+  "source_hash": "53040834b4c71685748e8a9029ea5af1420b5c22850e20ebade707fc65178c41"
 }
