@@ -10,6 +10,9 @@
         "Albouy, Genevieve",
         "King, Bradley R."
     ],
+    "EthicsApprovals": [
+        "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
+    ],
     "SourceDatasets": [
         {
             "DOI": "10.5281/zenodo.7347842",
@@ -20,7 +23,8 @@
     "ReferencesAndLinks": [
         "https://doi.org/10.1101/2022.05.11.491461",
         "https://zenodo.org/records/7347842",
-        "https://doi.org/10.1371/journal.pone.0280591"
+        "https://doi.org/10.1371/journal.pone.0280591",
+        "https://osf.io/7gxm3"
     ],
     "Version": "1.0.5",
     "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
