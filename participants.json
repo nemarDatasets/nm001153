@@ -1,5 +1,12 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Subject label used in the upstream archive"
+  },
+  "group": {
+    "Description": "Experiment 1 group, from the upstream folder names",
+    "Levels": {
+      "nap": "90-minute nap opportunity",
+      "no_nap": "Quiet wakefulness for the same duration"
+    }
   }
 }

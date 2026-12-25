@@ -1,3 +1,9 @@
+1.0.4	2026-12-25
+  - Removed an incorrect EthicsApprovals entry (it was journal instruction text, not an approval).
+  - Declared the dataset a derivative (500 Hz release of a 1000 Hz acquisition) and rewrote README.
+  - Renamed task label to delay; added events from the upstream marker files for all recordings.
+  - Added recording metadata from the publication and the group column in participants.tsv.
+
 1.0.3 2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 
@@ -5,7 +11,7 @@
   - Verified BIDS metadata and updated CHANGES date for publication.
 
 1.0.2 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 15 entries are "not documented upstream") (enrich_events).
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in an events code table (0 of 15 entries are "not documented upstream") (enrich_events).
 
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.

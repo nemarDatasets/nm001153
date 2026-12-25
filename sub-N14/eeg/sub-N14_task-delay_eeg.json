@@ -1,0 +1,20 @@
+{
+  "TaskName": "delay",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 5474.998,
+  "RecordingType": "continuous",
+  "EEGReference": "A2 (recording reference, as reported in the paper)",
+  "EEGGround": "middle of the forehead",
+  "EEGPlacementScheme": "10-20 system",
+  "EEGChannelCount": 7,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Polysomnography during the delay between two motor-task sessions: a 90-minute nap opportunity (nap group) or watching a film at minimal volume without subtitles (no-nap group).",
+  "ManufacturersModelName": "V-Amp"
+}
