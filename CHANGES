@@ -1,3 +1,6 @@
+1.0.9	2026-12-26
+	- Cite the Experiment 1 preregistration by its identifier in the ethics section so it is distinct from the Zenodo dataset source.
+
 1.0.8	2026-12-26
 	- Corrected RecordingDuration in all 50 EEG sidecars to include the final sample interval (2 ms at 500 Hz).
 	- Renamed README to README.md and documented the channel counts, duration calculation and source of the ethics approval. No recordings or markers changed.
