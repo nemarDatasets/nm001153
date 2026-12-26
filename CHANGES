@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+	- CHANGES: every version header now separates version and date with a tab; wording of the 1.0.2 entry tidied. No signal, event, label or metadata changes.
+
 1.0.6	2026-12-26
 	- README: corrected the Events section; every recording has an ODL marker and four have no CDL marker. No signal, event or label changes.
 
@@ -7,26 +10,26 @@
 	- Regenerated the quality report.
 
 1.0.4	2026-12-25
-  - Removed an incorrect EthicsApprovals entry (it was journal instruction text, not an approval).
-  - Declared the dataset a derivative (500 Hz release of a 1000 Hz acquisition) and rewrote README.
-  - Renamed task label to delay; added events from the upstream marker files for all recordings.
-  - Added recording metadata from the publication and the group column in participants.tsv.
+	- Removed an incorrect EthicsApprovals entry (it was journal instruction text, not an approval).
+	- Declared the dataset a derivative (500 Hz release of a 1000 Hz acquisition) and rewrote README.
+	- Renamed task label to delay; added events from the upstream marker files for all recordings.
+	- Added recording metadata from the publication and the group column in participants.tsv.
 
-1.0.3 2026-12-15
-  - Verified BIDS metadata and updated CHANGES date for publication.
+1.0.3	2026-12-15
+	- Verified BIDS metadata and updated CHANGES date for publication.
 
-1.0.2 2026-12-15
-  - Verified BIDS metadata and updated CHANGES date for publication.
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in an events code table (0 of 15 entries are "not documented upstream") (enrich_events).
+1.0.2	2026-12-15
+	- Verified BIDS metadata and updated CHANGES date for publication.
+	- events.json: column descriptions and Levels for event codes, taken from the upstream record/paper.
 
-1.0.1 2026-12-05
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+1.0.1	2026-12-05
+	- normalized SourceDatasets DOI to bare identifier.
+	- added README citation section.
+	- generated factual overview section from dataset metadata.
+	- generated factual conversion section from dataset metadata.
+	- added conditional licence and ethics status section.
+	- added factual at-a-glance summary.
+	- Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation" (DOI 10.5281/zenodo.7347842): recordings converted without altering the signals.
+1.0.0	2026-12-05
+	- NEMAR BIDS conversion of Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation" (DOI 10.5281/zenodo.7347842): recordings converted without altering the signals.
