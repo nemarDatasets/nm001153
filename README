@@ -9,7 +9,7 @@ Each recording covers the delay between two sessions of a motor sequence task, d
 Brain Products V-Amp. 13 channels: Fz, Cz, Pz, Oz, C3, C4, four EOG, two EMG and REF2. The paper reports A2 as the recording reference, a forehead ground and a 50 Hz notch filter; it does not say whether the notch is applied to the released files. The upstream files do not define the channel REF2.
 
 ## Events
-`*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. Some recordings have no CDL or no ODL marker upstream.
+`*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. All 50 recordings have an ODL marker; four (`sub-N10`, `sub-N12`, `sub-N13`, `sub-W17`) have no CDL marker.
 
 ## Conversion
 Signal samples were copied without filtering or resampling. The EDF patient, recording and start-date fields were anonymised. Five recordings (`sub-N05`, `sub-N08`, `sub-N11`, `sub-W03`, `sub-W09`) carry an embedded annotation track; in these the automatic recorder marker `New Segment` was rewritten in lower case, because the capitalised form was flagged as a possible personal name. No other annotation was changed.

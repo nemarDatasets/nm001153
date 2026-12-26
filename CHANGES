@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+	- README: corrected the Events section; every recording has an ODL marker and four have no CDL marker. No signal, event or label changes.
+
 1.0.5	2026-12-25
 	- EDF annotations: recorder marker 'New Segment' written in lower case in sub-N05, sub-N08, sub-N11, sub-W03 and sub-W09; signal samples unchanged.
 	- EthicsApprovals and README: quoted the ethics approval from the Experiment 1 preregistration (OSF registration 7gxm3) and the consent statement of the publication; described the conversion.
