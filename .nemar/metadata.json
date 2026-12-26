@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "description": "Polysomnography recordings (EEG, EOG, EMG) from Experiment 1 of a study on schema-facilitated motor memory consolidation, covering 50 healthy young adults. Each recording spans the delay between two motor sequence task sessions, during which participants either had a 90-minute nap opportunity or stayed awake watching a film. The data are a BIDS derivative of the original Zenodo release, resampled to 500 Hz, with markers converted to events files.",
-  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp using 13 channels (Fz, Cz, Pz, Oz, C3, C4, four EOG, two EMG and REF2). Recordings cover the delay interval between two motor sequence task sessions. Markers for closing and opening doors and lights were converted into events.tsv files. EDF signal samples were copied without filtering or resampling, and header identifiers were anonymised.",
+  "description": "Overnight-free polysomnography (EEG, EOG, EMG) recorded during the delay between two sessions of a motor sequence task in 50 healthy young adults. Half of the participants had a 90-minute nap opportunity and half stayed awake watching a film. The dataset supports a study of whether sleep influences schema-facilitated motor memory consolidation. It is a BIDS derivative of a Zenodo release, with files at 500 Hz.",
+  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp using 13 channels (Fz, Cz, Pz, Oz, C3, C4, four EOG, two EMG and REF2). Each recording covers the delay between two motor sequence task sessions, with a 90-minute nap opportunity or quiet wakefulness. Markers for closing and opening doors and lights were converted to events.tsv. The EDF signal samples were copied without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,9 +23,10 @@
   },
   "keywords": [
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
     },
     {
       "term": "Sleep",
@@ -33,15 +34,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "Memory Consolidation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069077"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "motor sequence learning"
+      "term": "motor memory consolidation"
     },
     {
       "term": "schema"
@@ -93,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f37c17a39bc692a9a51812aeac65b96a24dc3505ca3b7cf5a37ec18b8bbe6700"
+  "source_hash": "b051ecba1517124a75ec50b97b8705975404ca7954a387091d1b255608a94e10"
 }
