@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "description": "Overnight-free polysomnography (EEG, EOG, EMG) recorded during the delay between two sessions of a motor sequence task in 50 healthy young adults. Half of the participants had a 90-minute nap opportunity and half stayed awake watching a film. The dataset supports a study of whether sleep influences schema-facilitated motor memory consolidation. It is a BIDS derivative of a Zenodo release, with files at 500 Hz.",
-  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp using 13 channels (Fz, Cz, Pz, Oz, C3, C4, four EOG, two EMG and REF2). Each recording covers the delay between two motor sequence task sessions, with a 90-minute nap opportunity or quiet wakefulness. Markers for closing and opening doors and lights were converted to events.tsv. The EDF signal samples were copied without filtering or resampling.",
+  "description": "This BIDS derivative contains 50 polysomnography recordings from Experiment 1 of a study on schema-facilitated motor memory consolidation. Each recording covers the delay between two sessions of a motor sequence task, during which participants either had a 90-minute nap opportunity or stayed awake watching a film. The recordings include scalp EEG, EOG and chin EMG channels, with markers for closing and opening of doors and lights.",
+  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp recorder, giving 13 signal channels: six scalp EEG leads (Fz, Cz, Pz, Oz, C3, C4), a REF2 channel, four EOG channels and two chin EMG channels. The authors digitised at 1000 Hz and released EDF files at 500 Hz. Participants either napped for up to 90 minutes or stayed awake between two motor sequence task sessions. The BIDS conversion copied the signal samples unmodified and anonymised the EDF headers.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,10 +23,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "polysomnography"
     },
     {
-      "term": "polysomnography"
+      "term": "EEG"
     },
     {
       "term": "Sleep",
@@ -86,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b051ecba1517124a75ec50b97b8705975404ca7954a387091d1b255608a94e10"
+  "source_hash": "5b3236944d04d20d34079af89ca85db20b7e761b65d6f6426b855b2c4b69f7fc"
 }
