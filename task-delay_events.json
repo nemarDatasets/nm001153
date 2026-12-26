@@ -10,8 +10,8 @@
   "trial_type": {
     "Description": "Marker text from the upstream marker file",
     "Levels": {
-      "CDL": "Close doors and lights (start of the delay interval)",
-      "ODL": "Open doors and lights (end of the delay interval)",
+      "CDL": "Close doors and lights",
+      "ODL": "Open doors and lights",
       "participant is coughing": "Experimenter comment"
     }
   },

@@ -2,19 +2,23 @@
 
 This BIDS derivative contains 50 polysomnography recordings from Experiment 1 of Reverberi et al., one per participant (76.07 hours in total). The authors digitised the signals at 1000 Hz and released EDF files at 500 Hz. Each EEG sidecar reports the number of samples divided by 500 Hz, including the final sample interval.
 
-Each recording covers the delay between two sessions of a motor sequence task, during which participants had a 90-minute nap opportunity (`sub-N01` to `sub-N25`, group `nap`) or stayed awake watching a film (`sub-W01` to `sub-W25`, group `no_nap`). Task label `delay` refers to this interval in both groups. The motor task itself was not recorded with EEG.
+The paper reports that 55 people started Experiment 1 and five were excluded from all analyses. The 50 participants here match the final sample size. The recordings cover the monitored episode within the roughly four-hour break between motor task sessions. They do not span the entire break, the motor task sessions or the earlier habituation visit.
+
+The task label `delay` identifies that episode in both groups. The `group` column in `participants.tsv` distinguishes the 25 participants offered a 90-minute nap (`nap`) from the 25 who watched a film for the same period (`no_nap`). The labels describe the assigned conditions, regardless of time asleep.
 
 ## Recording
-The authors used a Brain Products V-Amp recorder. Each EDF contains 13 signal channels. The channel tables classify six scalp leads (Fz, Cz, Pz, Oz, C3 and C4) and REF2 as EEG, four channels as EOG and two as chin EMG. The paper reports A2 as the recording reference, a forehead ground and a 50 Hz notch filter; it does not say whether the notch is applied to the released files. The upstream files do not define the channel REF2.
+The authors used a Brain Products V-Amp recorder. Each EDF contains 13 signal channels. The channel tables classify six scalp leads (Fz, Cz, Pz, Oz, C3 and C4) and REF2 as EEG, four channels as EOG and two as chin EMG. The paper reports A2 as the recording reference, a forehead ground and a 50 Hz notch filter; it does not say whether the notch is applied to the released files. The paper describes A1 as a backup reference. The EDFs have no channel labelled A1, and the source documentation does not establish whether REF2 corresponds to A1.
 
 ## Events
 `*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. All 50 recordings have an ODL marker; four (`sub-N10`, `sub-N12`, `sub-N13`, `sub-W17`) have no CDL marker.
+
+The door and light markers describe the experimental setting. They do not indicate sleep onset or awakening.
 
 ## Conversion
 Signal samples were copied without filtering or resampling. The EDF patient, recording and start-date fields were anonymised. Five recordings (`sub-N05`, `sub-N08`, `sub-N11`, `sub-W03`, `sub-W09`) carry an embedded annotation track; in these the automatic recorder marker `New Segment` was rewritten in lower case, because the capitalised form was flagged as a possible personal name. No other annotation was changed.
 
 ## Scope
-Converted: the 50 Experiment 1 sleep recordings and their markers. Not included: Experiment 1 behavioural files, all of Experiment 2 (behavioural data only, no EEG), the figure data workbook and the identifier correspondence workbook. See the Zenodo record for the public files.
+This conversion includes the 50 Experiment 1 polysomnography recordings and the markers from their accompanying text files. It excludes the Experiment 1 behavioural files, all of Experiment 2 (behavioural data only), the figure data workbook and the identifier correspondence workbook.
 
 ## Source
 Reverberi S, Dolfen N, van Roy A, Albouy G, King BR. Zenodo, version 1. [Dataset record](https://zenodo.org/records/7347842) · [DOI 10.5281/zenodo.7347842](https://doi.org/10.5281/zenodo.7347842)
@@ -22,7 +26,7 @@ Reverberi S, Dolfen N, van Roy A, Albouy G, King BR. Zenodo, version 1. [Dataset
 Publication: https://doi.org/10.1371/journal.pone.0280591 (preprint: https://doi.org/10.1101/2022.05.11.491461)
 
 ## Ethics
-The preregistration of Experiment 1 (OSF registration 7gxm3, linked from the publication) states: "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
+The paper links Experiment 1 to OSF registration 7gxm3, *Effect of sleep on schema-mediated motor memory consolidation*. The authors state in their response to question 12: "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
 
 The publication (https://doi.org/10.1371/journal.pone.0280591, Methods, Participants) states: "All participants gave written informed consent before the start of the study and received compensation for their participation."
 

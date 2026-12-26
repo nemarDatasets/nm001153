@@ -15,6 +15,6 @@
   "EMGChannelCount": 2,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "TaskDescription": "Polysomnography during the delay between two motor-task sessions: a 90-minute nap opportunity (nap group) or watching a film at minimal volume without subtitles (no-nap group).",
+  "TaskDescription": "Polysomnography during the 90-minute nap opportunity or film viewing period within the approximately four-hour break between motor sequence task sessions. The group column in participants.tsv identifies the assigned condition.",
   "ManufacturersModelName": "V-Amp"
 }

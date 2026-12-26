@@ -1,3 +1,9 @@
+1.0.10	2026-12-26
+  - Added the preregistration title and question number for the quoted ethics approval in the README.
+  - Clarified the monitored episode within the break between task sessions in the README and EEG sidecars.
+  - Reconciled enrollment with the 50 recordings and distinguished the published electrode description from the EDF labels.
+  - Defined CDL and ODL as door and light markers in the event dictionary. Event times and recordings are unchanged.
+
 1.0.9	2026-12-26
 	- Cite the Experiment 1 preregistration by its identifier in the ethics section so it is distinct from the Zenodo dataset source.
 
