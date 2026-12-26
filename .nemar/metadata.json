@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "description": "This BIDS derivative contains 50 overnight-free polysomnography recordings from Experiment 1 of a study on whether sleep influences schema-facilitated motor memory consolidation. Participants were assigned either to a 90-minute nap or to watch a film during a roughly four-hour break between motor task sessions. The recordings comprise EEG, EOG and chin EMG channels with door and light event markers.",
-  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp recorder, digitised at 1000 Hz and released as EDF files at 500 Hz. Each file has 13 channels: six scalp EEG leads (Fz, Cz, Pz, Oz, C3, C4), a REF2 channel, four EOG channels and two chin EMG channels. Recordings cover the monitored episode between motor task sessions in nap and no-nap groups. Markers (close/open doors and lights) were converted to events.tsv.",
+  "description": "This BIDS derivative contains 50 overnight-style polysomnography recordings from Experiment 1 of a study on schema-facilitated motor memory consolidation. Participants were assigned either to take a 90-minute nap or to watch a film during a roughly four-hour break between motor task sessions. The EDF recordings include scalp EEG, EOG and chin EMG channels, with markers for closing and opening doors and lights, and are derived from a Zenodo release.",
+  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp recorder, digitised at 1000 Hz and released as EDF files at 500 Hz. Each file has 13 channels: six scalp EEG leads (Fz, Cz, Pz, Oz, C3, C4), a REF2 channel, four EOG channels and two chin EMG channels. Participants were assigned to a 90-minute nap or a film-watching control condition. Conversion to BIDS copied samples unmodified, anonymised the EDF headers and converted the marker files to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -52,7 +52,7 @@
     {
       "identifier": "10.1101/2022.05.11.491461",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1371/journal.pone.0280591",
@@ -86,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5fb836a4b5ba3e8c706ee07bc185f9793ef991cd91edace8a38b5654f606cfae"
+  "source_hash": "fb9bf2be29508426a9f215b423152284ffc2800145f4f817197b6935b5ed35f8"
 }
