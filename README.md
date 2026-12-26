@@ -26,9 +26,13 @@ Reverberi S, Dolfen N, van Roy A, Albouy G, King BR. Zenodo, version 1. [Dataset
 Publication: https://doi.org/10.1371/journal.pone.0280591 (preprint: https://doi.org/10.1101/2022.05.11.491461)
 
 ## Ethics
-The paper links Experiment 1 to OSF registration 7gxm3, *Effect of sleep on schema-mediated motor memory consolidation*. The authors state in their response to question 12: "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
+The paper links Experiment 1 to [OSF registration 7gxm3](https://osf.io/7gxm3), *Effect of sleep on schema-mediated motor memory consolidation*. Question 12 identifies the approving body as the local Ethics Committee and gives protocol number B322201525025.
 
-The publication (https://doi.org/10.1371/journal.pone.0280591, Methods, Participants) states: "All participants gave written informed consent before the start of the study and received compensation for their participation."
+> "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
+
+In the [Participants section of the paper](https://doi.org/10.1371/journal.pone.0280591), the authors confirm that participants gave written consent.
+
+> "All participants gave written informed consent before the start of the study and received compensation for their participation."
 
 ## Licence
-CC-BY-4.0, the licence of the Zenodo record.
+The [Zenodo record](https://zenodo.org/records/7347842) licenses the data under CC-BY-4.0. See [LICENSE](LICENSE) for the full terms.

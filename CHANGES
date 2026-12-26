@@ -1,3 +1,8 @@
+1.0.11	2026-12-26
+  - Linked the Experiment 1 ethics registration and distinguished protocol approval from the published consent statement.
+  - Replaced the publication notice and licence text with the unprefaced CC-BY-4.0 legal text.
+  - Refreshed the quality report for the same 50 recordings.
+
 1.0.10	2026-12-26
   - Added the preregistration title and question number for the quoted ethics approval in the README.
   - Clarified the monitored episode within the break between task sessions in the README and EEG sidecars.
