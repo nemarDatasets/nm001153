@@ -4,7 +4,7 @@
   "PowerLineFrequency": 50,
   "SamplingFrequency": 500.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 5424.998,
+  "RecordingDuration": 5425.0,
   "RecordingType": "continuous",
   "EEGReference": "A2 (recording reference, as reported in the paper)",
   "EEGGround": "middle of the forehead",

@@ -1,3 +1,7 @@
+1.0.8	2026-12-26
+	- Corrected RecordingDuration in all 50 EEG sidecars to include the final sample interval (2 ms at 500 Hz).
+	- Renamed README to README.md and documented the channel counts, duration calculation and source of the ethics approval. No recordings or markers changed.
+
 1.0.7	2026-12-26
 	- CHANGES: every version header now separates version and date with a tab; wording of the 1.0.2 entry tidied. No signal, event, label or metadata changes.
 

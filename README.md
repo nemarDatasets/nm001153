@@ -1,12 +1,11 @@
 # Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation"
 
-## What this dataset is
-Polysomnography (EEG, EOG, EMG) from Experiment 1 of Reverberi et al.: 50 healthy young adults, one recording each, 76.1 h in total. It is a derivative: the released files are at 500 Hz, while the paper reports digitisation at 1000 Hz.
+This BIDS derivative contains 50 polysomnography recordings from Experiment 1 of Reverberi et al., one per participant (76.07 hours in total). The authors digitised the signals at 1000 Hz and released EDF files at 500 Hz. Each EEG sidecar reports the number of samples divided by 500 Hz, including the final sample interval.
 
 Each recording covers the delay between two sessions of a motor sequence task, during which participants had a 90-minute nap opportunity (`sub-N01` to `sub-N25`, group `nap`) or stayed awake watching a film (`sub-W01` to `sub-W25`, group `no_nap`). Task label `delay` refers to this interval in both groups. The motor task itself was not recorded with EEG.
 
 ## Recording
-Brain Products V-Amp. 13 channels: Fz, Cz, Pz, Oz, C3, C4, four EOG, two EMG and REF2. The paper reports A2 as the recording reference, a forehead ground and a 50 Hz notch filter; it does not say whether the notch is applied to the released files. The upstream files do not define the channel REF2.
+The authors used a Brain Products V-Amp recorder. Each EDF contains 13 signal channels. The channel tables classify six scalp leads (Fz, Cz, Pz, Oz, C3 and C4) and REF2 as EEG, four channels as EOG and two as chin EMG. The paper reports A2 as the recording reference, a forehead ground and a 50 Hz notch filter; it does not say whether the notch is applied to the released files. The upstream files do not define the channel REF2.
 
 ## Events
 `*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. All 50 recordings have an ODL marker; four (`sub-N10`, `sub-N12`, `sub-N13`, `sub-W17`) have no CDL marker.
@@ -18,12 +17,12 @@ Signal samples were copied without filtering or resampling. The EDF patient, rec
 Converted: the 50 Experiment 1 sleep recordings and their markers. Not included: Experiment 1 behavioural files, all of Experiment 2 (behavioural data only, no EEG), the figure data workbook and the identifier correspondence workbook. See the Zenodo record for the public files.
 
 ## Source
-Reverberi S, Dolfen N, van Roy A, Albouy G, King BR. "Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation"", version 1, Zenodo. https://zenodo.org/records/7347842, https://doi.org/10.5281/zenodo.7347842
+Reverberi S, Dolfen N, van Roy A, Albouy G, King BR. Zenodo, version 1. [Dataset record](https://zenodo.org/records/7347842) · [DOI 10.5281/zenodo.7347842](https://doi.org/10.5281/zenodo.7347842)
 
 Publication: https://doi.org/10.1371/journal.pone.0280591 (preprint: https://doi.org/10.1101/2022.05.11.491461)
 
 ## Ethics
-The preregistration of Experiment 1 (OSF registration 7gxm3, linked from the publication) states: "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
+The preregistration of Experiment 1 ([OSF registration 7gxm3](https://osf.io/7gxm3), linked from the publication) states: "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
 
 The publication (https://doi.org/10.1371/journal.pone.0280591, Methods, Participants) states: "All participants gave written informed consent before the start of the study and received compensation for their participation."
 
