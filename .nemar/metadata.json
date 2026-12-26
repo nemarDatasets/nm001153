@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-  "description": "This BIDS derivative contains 50 polysomnography recordings from Experiment 1 of a study on schema-facilitated motor memory consolidation. Each recording covers the delay between two sessions of a motor sequence task, during which participants either had a 90-minute nap opportunity or stayed awake watching a film. The recordings include scalp EEG, EOG and chin EMG channels, with markers for closing and opening of doors and lights.",
-  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp recorder, giving 13 signal channels: six scalp EEG leads (Fz, Cz, Pz, Oz, C3, C4), a REF2 channel, four EOG channels and two chin EMG channels. The authors digitised at 1000 Hz and released EDF files at 500 Hz. Participants either napped for up to 90 minutes or stayed awake between two motor sequence task sessions. The BIDS conversion copied the signal samples unmodified and anonymised the EDF headers.",
+  "description": "This BIDS derivative contains 50 overnight-free polysomnography recordings from Experiment 1 of a study on schema-facilitated motor memory consolidation, totaling about 76 hours. Each recording covers the delay between two sessions of a motor sequence task, during which participants either had a 90-minute nap opportunity or stayed awake watching a film. Recordings include six scalp EEG leads, EOG and chin EMG channels, and event markers such as closing and opening of doors and lights.",
+  "methods_description": "Polysomnography was recorded with a Brain Products V-Amp recorder, digitised at 1000 Hz and released as EDF files at 500 Hz. Each file has 13 channels: six scalp EEG leads (Fz, Cz, Pz, Oz, C3, C4), REF2, four EOG channels and two chin EMG channels. Participants either napped for up to 90 minutes or stayed awake watching a film between two motor sequence task sessions. Signal samples were copied without filtering or resampling, and header identifiers were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,6 +41,9 @@
     },
     {
       "term": "nap"
+    },
+    {
+      "term": "motor sequence learning"
     }
   ],
   "related_identifiers": [
@@ -86,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5b3236944d04d20d34079af89ca85db20b7e761b65d6f6426b855b2c4b69f7fc"
+  "source_hash": "abe86782e01f592b6f7a840c975e3148d6a13bc680f1882d37749b2b4be74f62"
 }
