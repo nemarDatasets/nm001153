@@ -9,6 +9,10 @@ The task label `delay` identifies that episode in both groups. The `group` colum
 ## Recording
 The authors used a Brain Products V-Amp recorder. Each EDF contains 13 signal channels. The channel tables classify six scalp leads (Fz, Cz, Pz, Oz, C3 and C4) and REF2 as EEG, four channels as EOG and two as chin EMG. The paper reports A2 as the recording reference, a forehead ground and a 50 Hz notch filter; it does not say whether the notch is applied to the released files. The paper describes A1 as a backup reference. The EDFs have no channel labelled A1, and the source documentation does not establish whether REF2 corresponds to A1.
 
+### Amplitude resolution
+
+The 16-bit EDF exports have different amplitude steps across channels and recordings. For the seven channels classified as EEG, the step ranges from 0.112 to 4.870 µV per digital count (rounded to three decimals). In each recording at least one EEG channel exceeds 1 µV per count. This affects 247 of the 350 EEG channel traces and limits the interpretation of small voltage changes. To calculate a channel’s step, divide the difference between its physical maximum and minimum by the difference between its digital maximum and minimum in the EDF header.
+
 ## Events
 `*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. All 50 recordings have an ODL marker; four (`sub-N10`, `sub-N12`, `sub-N13`, `sub-W17`) have no CDL marker.
 
@@ -26,7 +30,7 @@ Reverberi S, Dolfen N, van Roy A, Albouy G, King BR. Zenodo, version 1. [Dataset
 Publication: https://doi.org/10.1371/journal.pone.0280591 (preprint: https://doi.org/10.1101/2022.05.11.491461)
 
 ## Ethics
-The paper links Experiment 1 to [OSF registration 7gxm3](https://osf.io/7gxm3), *Effect of sleep on schema-mediated motor memory consolidation*. Question 12 identifies the approving body as the local Ethics Committee and gives protocol number B322201525025.
+The paper links Experiment 1 to OSF registration 7gxm3, *Effect of sleep on schema-mediated motor memory consolidation*. Question 12 identifies the approving body as the local Ethics Committee and gives protocol number B322201525025.
 
 > "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
 

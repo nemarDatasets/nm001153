@@ -1,3 +1,7 @@
+1.0.12	2026-12-26
+  - Documented the amplitude resolution of the 50 EDF recordings and its implications for small voltage changes.
+  - Cited the ethics registration by title, identifier and question number to distinguish it from the Zenodo recording source.
+
 1.0.11	2026-12-26
   - Linked the Experiment 1 ethics registration and distinguished protocol approval from the published consent statement.
   - Replaced the publication notice and licence text with the unprefaced CC-BY-4.0 legal text.
