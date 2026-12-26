@@ -1,0 +1,6 @@
+{
+  "edf_step": {
+    "Description": "Amplitude change in microvolts per digital count, calculated from the physical and digital extrema in the source EDF channel header.",
+    "Units": "uV"
+  }
+}

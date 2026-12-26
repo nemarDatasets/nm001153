@@ -11,15 +11,17 @@ The authors used a Brain Products V-Amp recorder. Each EDF contains 13 signal ch
 
 ### Amplitude resolution
 
-The 16-bit EDF exports have different amplitude steps across channels and recordings. For the seven channels classified as EEG, the step ranges from 0.112 to 4.870 µV per digital count (rounded to three decimals). In each recording at least one EEG channel exceeds 1 µV per count. This affects 247 of the 350 EEG channel traces and limits the interpretation of small voltage changes. To calculate a channel’s step, divide the difference between its physical maximum and minimum by the difference between its digital maximum and minimum in the EDF header.
+The 16-bit EDF exports have different amplitude steps across channels and recordings. For the seven channels classified as EEG, the step ranges from 0.112 to 4.870 µV per digital count (rounded to three decimals). In each recording at least one EEG channel exceeds 1 µV per count. This affects 247 of the 350 EEG channel traces and limits the interpretation of small voltage changes. The `edf_step` column in each `*_channels.tsv` gives this value for all 13 channels in microvolts per count. To reproduce it, divide the difference between its physical maximum and minimum by the difference between its digital maximum and minimum in the EDF header.
+
+The authors’ [archive guide](https://zenodo.org/records/7347842/files/README.txt) lists one EDF and one marker text file per participant under “Sleep recordings” in `Experiment 1.zip`. The amplitude steps come from those EDFs. Storing the same samples at a higher bit depth would preserve the original steps.
 
 ## Events
-`*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. All 50 recordings have an ODL marker; four (`sub-N10`, `sub-N12`, `sub-N13`, `sub-W17`) have no CDL marker.
+`*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. All 50 recordings have an ODL marker; 46 have a CDL marker. The `sample` column counts from zero at 500 Hz. Divide it by 500 to obtain `onset` in seconds.
 
 The door and light markers describe the experimental setting. They do not indicate sleep onset or awakening.
 
 ## Conversion
-Signal samples were copied without filtering or resampling. The EDF patient, recording and start-date fields were anonymised. Five recordings (`sub-N05`, `sub-N08`, `sub-N11`, `sub-W03`, `sub-W09`) carry an embedded annotation track; in these the automatic recorder marker `New Segment` was rewritten in lower case, because the capitalised form was flagged as a possible personal name. No other annotation was changed.
+Signal samples were copied without filtering or resampling. The EDF patient, recording and start-date fields were anonymised. Five recordings carry an embedded annotation track; in these the automatic recorder marker `New Segment` was rewritten in lower case, because the capitalised form was flagged as a possible personal name. No other annotation was changed.
 
 ## Scope
 This conversion includes the 50 Experiment 1 polysomnography recordings and the markers from their accompanying text files. It excludes the Experiment 1 behavioural files, all of Experiment 2 (behavioural data only), the figure data workbook and the identifier correspondence workbook.

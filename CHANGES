@@ -1,3 +1,7 @@
+1.0.13	2026-12-26
+  - Added the EDF amplitude step for each channel to the channel tables and defined it in task-delay_channels.json. Recording samples remain unchanged.
+  - Linked the source archive guide and explained event timing in the README. Applied the NEMAR CC-BY-4.0 licence template.
+
 1.0.12	2026-12-26
   - Documented the amplitude resolution of the 50 EDF recordings and its implications for small voltage changes.
   - Cited the ethics registration by title, identifier and question number to distinguish it from the Zenodo recording source.

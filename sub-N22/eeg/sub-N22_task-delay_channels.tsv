@@ -1,14 +1,14 @@
-name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Fz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
-Cz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
-Pz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
-Oz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
-C3	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
-C4	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
-EOGL	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a
-EOGR	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a
-EOGU	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a
-EOGD	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a
-EMG1	EMG	uV	0.0	250.0	ElectroMyoGram	500	good	n/a
-EMG2	EMG	uV	0.0	250.0	ElectroMyoGram	500	good	n/a
-REF2	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	edf_step
+Fz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a	3.726214563
+Cz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a	4.073068782
+Pz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a	3.056410560
+Oz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a	3.590151831
+C3	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a	4.193765104
+C4	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a	3.189648006
+EOGL	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a	1.034883085
+EOGR	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a	3.656982384
+EOGU	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a	3.219307845
+EOGD	EOG	uV	0.0	250.0	ElectroOculoGram	500	good	n/a	1.909301678
+EMG1	EMG	uV	0.0	250.0	ElectroMyoGram	500	good	n/a	1.112678789
+EMG2	EMG	uV	0.0	250.0	ElectroMyoGram	500	good	n/a	3.658515691
+REF2	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a	3.047479709
