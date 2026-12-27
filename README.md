@@ -13,7 +13,15 @@ The authors used a Brain Products V-Amp recorder. Each EDF contains 13 signal ch
 
 The 16-bit EDF exports have different amplitude steps across channels and recordings. For the seven channels classified as EEG, the step ranges from 0.112 to 4.870 µV per digital count (rounded to three decimals). In each recording at least one EEG channel exceeds 1 µV per count. This affects 247 of the 350 EEG channel traces and limits the interpretation of small voltage changes. The `edf_step` column in each `*_channels.tsv` gives this value for all 13 channels in microvolts per count. To reproduce it, divide the difference between its physical maximum and minimum by the difference between its digital maximum and minimum in the EDF header.
 
-The authors’ [archive guide](https://zenodo.org/records/7347842/files/README.txt) lists one EDF and one marker text file per participant under “Sleep recordings” in `Experiment 1.zip`. The amplitude steps come from those EDFs. Storing the same samples at a higher bit depth would preserve the original steps.
+The table counts recordings where the voltage step exceeds 1 µV per count for each EEG channel. Each column covers the same 50 recordings.
+
+| Channel | Fz | Cz | Pz | Oz | C3 | C4 | REF2 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Recordings above 1 µV per count | 45 | 33 | 40 | 29 | 30 | 45 | 25 |
+
+For example, 45 of the 50 Fz traces have a step larger than 1 µV. Check the channel table for the recording of interest before analysing low-amplitude signals.
+
+The authors’ [archive guide](https://zenodo.org/records/7347842/files/README.txt) lists one EDF and one marker text file per participant under “Sleep recordings” in `Experiment 1.zip`. The amplitude steps come from those EDFs. The archive contains 50 EDF files and 100 text files. It provides no higher-precision signal files. Increasing the bit depth of these exports cannot recover the lost resolution.
 
 ## Events
 `*_events.tsv` hold the markers of the upstream marker files: CDL (close doors and lights), ODL (open doors and lights) and one experimenter comment. All 50 recordings have an ODL marker; 46 have a CDL marker. The `sample` column counts from zero at 500 Hz. Divide it by 500 to obtain `onset` in seconds.
@@ -32,7 +40,7 @@ Reverberi S, Dolfen N, van Roy A, Albouy G, King BR. Zenodo, version 1. [Dataset
 Publication: https://doi.org/10.1371/journal.pone.0280591 (preprint: https://doi.org/10.1101/2022.05.11.491461)
 
 ## Ethics
-The paper links Experiment 1 to OSF registration 7gxm3, *Effect of sleep on schema-mediated motor memory consolidation*. Question 12 identifies the approving body as the local Ethics Committee and gives protocol number B322201525025.
+The paper links Experiment 1 to [OSF registration 7gxm3](https://osf.io/7gxm3), *Effect of sleep on schema-mediated motor memory consolidation*. The registration documents the protocol. Zenodo hosts the recordings. Question 12 of the registration identifies the approving body as the local Ethics Committee and gives protocol number B322201525025.
 
 > "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
 

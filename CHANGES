@@ -1,3 +1,8 @@
+1.0.14	2026-12-27
+  - Linked the Experiment 1 ethics registration directly from the README.
+  - Added per-channel counts of recordings with voltage steps above 1 µV per count and documented the available source formats.
+  - Regenerated the quality report for all 50 recordings.
+
 1.0.13	2026-12-26
   - Added the EDF amplitude step for each channel to the channel tables and defined it in task-delay_channels.json. Recording samples remain unchanged.
   - Linked the source archive guide and explained event timing in the README. Applied the NEMAR CC-BY-4.0 licence template.
