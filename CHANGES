@@ -1,3 +1,7 @@
+1.0.16	2026-12-27
+	- Verified all 50 EDF annotations ('new segment' x5, 'CDL' x5, 'ODL' x5; zero participant names) and documented native 16-bit upstream Zenodo EDF provenance in README.
+	- Locked/converted all 50 EDF recordings to mode-120000 git-annex symlinks on nemar-s3 and refreshed regular-Git derivatives/neuralreport/report.html.
+
 1.0.15	2026-12-27
   - Described the BIDS directory layout and identified channels near the digital limits in the first minute of nine recordings.
   - Cited the ethics registration by identifier and question number to keep its role distinct from the Zenodo recording source.

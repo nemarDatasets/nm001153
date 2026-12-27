@@ -1,40 +1,40 @@
 {
-    "Name": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
-    "BIDSVersion": "1.10.0",
-    "DatasetType": "derivative",
-    "License": "CC-BY-4.0",
-    "Authors": [
-        "Reverberi, Serena",
-        "Dolfen, Nina",
-        "van Roy, Anke",
-        "Albouy, Genevieve",
-        "King, Bradley R."
-    ],
-    "EthicsApprovals": [
-        "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
-    ],
-    "SourceDatasets": [
-        {
-            "DOI": "10.5281/zenodo.7347842",
-            "URL": "https://zenodo.org/records/7347842",
-            "Version": "1"
-        }
-    ],
-    "ReferencesAndLinks": [
-        "https://doi.org/10.1101/2022.05.11.491461",
-        "https://zenodo.org/records/7347842",
-        "https://doi.org/10.1371/journal.pone.0280591"
-    ],
-    "Version": "1.0.15",
-    "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
-    "GeneratedBy": [
-        {
-            "Name": "Upstream export by the original authors",
-            "Description": "The paper reports digitisation at 1000 Hz; the released EDF files are at 500 Hz. The export step is not documented upstream."
-        },
-        {
-            "Name": "NEMAR BIDS conversion",
-            "Description": "EDF signal samples copied unmodified; header identifiers anonymised; recorder marker 'New Segment' written in lower case in five recordings; upstream marker files converted to events.tsv."
-        }
-    ]
+  "Name": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Reverberi, Serena",
+    "Dolfen, Nina",
+    "van Roy, Anke",
+    "Albouy, Genevieve",
+    "King, Bradley R."
+  ],
+  "EthicsApprovals": [
+    "Every participant will give written informed consent before participating in this research protocol, which has already been approved by the local Ethics Committee (B322201525025) and will be conducted according to the declaration of Helsinki (2013)."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.7347842",
+      "URL": "https://zenodo.org/records/7347842",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2022.05.11.491461",
+    "https://zenodo.org/records/7347842",
+    "https://doi.org/10.1371/journal.pone.0280591"
+  ],
+  "Version": "1.0.16",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Upstream export by the original authors",
+      "Description": "The paper reports digitisation at 1000 Hz; the released EDF files are at 500 Hz. The export step is not documented upstream."
+    },
+    {
+      "Name": "NEMAR BIDS conversion",
+      "Description": "EDF signal samples copied unmodified; header identifiers anonymised; recorder marker 'New Segment' written in lower case in five recordings; upstream marker files converted to events.tsv."
+    }
+  ]
 }
