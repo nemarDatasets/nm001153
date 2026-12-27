@@ -1,3 +1,7 @@
+1.0.15	2026-12-27
+  - Described the BIDS directory layout and identified channels near the digital limits in the first minute of nine recordings.
+  - Cited the ethics registration by identifier and question number to keep its role distinct from the Zenodo recording source.
+
 1.0.14	2026-12-27
   - Linked the Experiment 1 ethics registration directly from the README.
   - Added per-channel counts of recordings with voltage steps above 1 µV per count and documented the available source formats.
