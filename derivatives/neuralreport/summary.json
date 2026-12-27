@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-27T00:59:33+00:00",
+  "generated_at": "2026-12-27T18:39:04+00:00",
   "dataset_id": "nm001153",
   "dataset_title": "Dataset for manuscript \"Sleep does not influence schema-facilitated motor memory consolidation\"",
   "modality": "eeg",
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261227T005902Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261227T183846Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "ad627a5c4c53b9dc",
+      "cache_root": "6d815a585b6fea66",
       "complete": true
     },
-    "generated_at": "2026-12-27T00:59:02+00:00",
-    "invocation_id": "4cba7816cbe846a79b934d698b6e669a",
+    "generated_at": "2026-12-27T18:38:46+00:00",
+    "invocation_id": "9d72bb4817cb4aa6b30c4d7d8613883b",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0005033910274505615,
-        "overview": 0.0013208836317062378,
-        "data_volume": 0.0022938698530197144,
-        "study_overview": 12.498447895050049,
-        "sensor3d": 0.00043714046478271484,
-        "events": 0.010500073432922363,
-        "evoked": 7.4356794357299805e-06,
-        "decoding": 4.798173904418945e-06,
-        "drop_grid": 4.976987838745117e-06,
-        "encoding": 4.187226295471191e-06,
-        "connectivity": 3.844499588012695e-06,
-        "config": 0.3246249258518219,
-        "runtime": 0.0002330094575881958
+        "verdict": 0.00039514899253845215,
+        "overview": 0.0009672790765762329,
+        "data_volume": 0.0026196539402008057,
+        "study_overview": 1.125365510582924,
+        "sensor3d": 0.00028645992279052734,
+        "events": 0.0065581053495407104,
+        "evoked": 3.7401914596557617e-06,
+        "decoding": 1.773238182067871e-06,
+        "drop_grid": 2.3692846298217773e-06,
+        "encoding": 2.3543834686279297e-06,
+        "connectivity": 2.2202730178833008e-06,
+        "config": 0.02131861448287964,
+        "runtime": 0.00013819336891174316
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-27T00:59:02+00:00",
+      "recorded_at": "2026-12-27T18:38:46+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 19.895870074629784,
-      "accounted_s": 13.698171019554138,
-      "overhead_s": 6.1976990550756454,
+      "total_s": 5.394068881869316,
+      "accounted_s": 4.40073598921299,
+      "overhead_s": 0.9933328926563263,
       "phases": {
-        "events loading (Study.run)": 0.26761607825756073,
-        "events url map": 0.022091969847679138,
-        "figures build": 0.003162860870361328,
-        "verdict": 0.0006923973560333252,
-        "report + figures": 13.404607713222504
+        "events loading (Study.run)": 0.9930379390716553,
+        "events url map": 0.023542478680610657,
+        "figures build": 0.0019022226333618164,
+        "verdict": 0.00027222931385040283,
+        "report + figures": 3.3819811195135117
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261227T005902Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261227T183846Z_validation.single.html"
   },
   "failures": []
 }
