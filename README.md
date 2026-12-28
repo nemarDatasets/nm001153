@@ -70,3 +70,7 @@ In the [Participants section of the paper](https://doi.org/10.1371/journal.pone.
 
 ## Licence
 The [Zenodo record](https://zenodo.org/records/7347842) licenses the data under CC-BY-4.0. See [LICENSE](LICENSE) for the full terms.
+
+## Native 16-bit EDF precision disclosure
+
+The upstream Zenodo deposit (`https://doi.org/10.5281/zenodo.7347842`) distributes native 16-bit EDF files. The EDF files in this repository retain the exact unmodified upstream quantization step sizes (e.g., Fz 3.726 uV, Cz 4.073 uV, Pz 3.056 uV); no upscaling or lossy re-quantization was performed.
