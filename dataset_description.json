@@ -36,5 +36,6 @@
       "Name": "NEMAR BIDS conversion",
       "Description": "EDF signal samples copied unmodified; header identifiers anonymised; recorder marker 'New Segment' written in lower case in five recordings; upstream marker files converted to events.tsv."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001153"
 }
