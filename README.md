@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001153-blue)](https://doi.org/10.82901/nemar.nm001153)
+
 # Dataset for manuscript "Sleep does not influence schema-facilitated motor memory consolidation"
 
 This BIDS derivative contains 50 polysomnography recordings from Experiment 1 of Reverberi et al., one per participant (76.07 hours in total). The authors digitised the signals at 1000 Hz and released EDF files at 500 Hz. Each EEG sidecar reports the number of samples divided by 500 Hz, including the final sample interval.
